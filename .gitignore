@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environments
+env/
+venv/
+
+# Data / models (VERY IMPORTANT)
+processed/
+models/
+*.h5
+*.pt
+*.pth
+
+# OS files
+.DS_Store
